@@ -7,14 +7,14 @@
 ### Hindi anime infrastructure, not another half-broken scraper.
 
 Multi-provider REST API for **AnimeSalt** + **WatchAnimeWorld**.  
-Home Â· search Â· details Â· seasons Â· embeds Â· categories â€” **one JSON contract**.
+Home · search · details · seasons · embeds · categories — **one JSON contract**.
 
-[![Node](https://img.shields.io/badge/Node.js-â‰¥18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Node](https://img.shields.io/badge/Node.js-≥18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![Express](https://img.shields.io/badge/Express-4-black?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com)
 [![License](https://img.shields.io/badge/License-ISC-3b82f6?style=for-the-badge)](LICENSE)
 [![Team](https://img.shields.io/badge/Dark%20%26%20Pyro-Team-a78bfa?style=for-the-badge)](#credit)
 
-**[Full API docs â†’ `docs.md`](docs.md)** Â· **Live UI â†’ `/docs.html`**
+**[Full API docs → `docs.md`](docs.md)** · **Live UI → `/docs.html`**
 
 </div>
 
@@ -93,9 +93,9 @@ All routes are under **`/api`**. Optional global query: **`provider`**.
 | `GET` | `/episodes/:id/:season` | Season episodes |
 | `GET` | `/embed/:id` | Episode servers / embeds |
 | `GET` | `/category/*` | Category / filter browse |
-| `GET` | `/letter/:letter` | Aâ€“Z index |
+| `GET` | `/letter/:letter` | A–Z index |
 
-Deep request/response examples â†’ **[`docs.md`](docs.md)**.
+Deep request/response examples → **[`docs.md`](docs.md)**.
 
 ---
 
@@ -119,21 +119,21 @@ CORS_ORIGIN=*
 
 ```
 Renime-API/
-â”œâ”€â”€ public/                 # Landing, docs UI, 403, 404
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ base/               # Provider-aware base URL
-â”‚   â”œâ”€â”€ config/             # env + providers + user-agents
-â”‚   â”œâ”€â”€ controllers/        # HTTP layer
-â”‚   â”œâ”€â”€ extractors/         # Cheerio scrapers
-â”‚   â”œâ”€â”€ middleware/         # CORS gate, errors, validation
-â”‚   â”œâ”€â”€ routes/
-â”‚   â””â”€â”€ utils/              # http client, response helpers
-â”œâ”€â”€ server.js
-â”œâ”€â”€ docs.md                 # Full API reference
-â””â”€â”€ package.json
+├── public/                 # Landing, docs UI, 403, 404
+├── src/
+│   ├── base/               # Provider-aware base URL
+│   ├── config/             # env + providers + user-agents
+│   ├── controllers/        # HTTP layer
+│   ├── extractors/         # Cheerio scrapers
+│   ├── middleware/         # CORS gate, errors, validation
+│   ├── routes/
+│   └── utils/              # http client, response helpers
+├── server.js
+├── docs.md                 # Full API reference
+└── package.json
 ```
 
-**Stack:** Node â‰¥ 18 Â· Express Â· Cheerio Â· Axios Â· Zod Â· Helmet Â· CORS Â· Compression
+**Stack:** Node ≥ 18 · Express · Cheerio · Axios · Zod · Helmet · CORS · Compression
 
 ---
 
@@ -182,7 +182,7 @@ This project is attributed to **Dark & Pyro Team** only.
 
 ## License
 
-**ISC** Â· Copyright Â© 2025 **Dark & Pyro Team**
+**ISC** · Copyright © 2025 **Dark & Pyro Team**
 
 ### Disclaimer
 
@@ -196,8 +196,8 @@ All media remains the property of its respective rights holders.
 
 **Build on Renime. Ship faster.**
 
-Read [`docs.md`](docs.md) Â· open `/docs.html` Â· `npm run dev`
+Read [`docs.md`](docs.md) · open `/docs.html` · `npm run dev`
 
 </div>
 
-### dont forget to give a star â­ :)
+### dont forget to give a star ⭐ :)
